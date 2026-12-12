@@ -1,0 +1,10 @@
+# Field flight safety for the car-follow mission (outdoors, GPS). Apply before every field day and after any bench session:
+#   ~/yolo/bin/python fc_params.py apply car_field_safety.parm
+FS_THR_ENABLE  3
+FS_EKF_ACTION  1
+FS_CRASH_CHECK 1
+FENCE_ENABLE   1
+FENCE_TYPE     3
+FENCE_ALT_MAX  4
+FENCE_RADIUS   20
+FENCE_ACTION   2

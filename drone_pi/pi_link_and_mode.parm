@@ -1,0 +1,6 @@
+# Raspberry Pi <-> Pixhawk link on TELEM2 and the mode-switch slot that starts the mission.
+# Apply once (a new Pixhawk talks at 57600 on TELEM2; after this file and a reboot it is 921600):
+#   ~/yolo/bin/python fc_params.py --port /dev/ttyAMA0,57600 apply pi_link_and_mode.parm --reboot
+SERIAL2_PROTOCOL 2
+SERIAL2_BAUD     921
+FLTMODE6         4

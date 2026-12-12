@@ -1,0 +1,4 @@
+# Bench test without GPS (indoors, PROPS OFF). Arm in STABILIZE or ALT_HOLD, not LOITER/GUIDED (those need GPS).
+# The geofence needs a position fix, so it blocks arming ("PreArm: Fence requires position"): turn it off here.
+# Before any outdoor flight restore it:  fc_params.py apply car_field_safety.parm   (in this folder)
+FENCE_ENABLE 0
